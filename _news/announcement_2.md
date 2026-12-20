@@ -6,7 +6,7 @@ inline: false
 related_posts: false
 ---
 
-I successfully defended my master's thesis. 
+I successfully defended my master's thesis.
 
 ---
 
@@ -21,7 +21,7 @@ Additionally, I want to express my appreciation to Dr. Marjan Sirjani and Fereid
 ---
 
 Abstract of my Dissertation:
-The explosive growth of Internet of Things (IoT) has brought forth formidable challenges related to data security, privacy, and integrity. This thesis investigates decentralized solutions, with a particular focus on blockchain technology, to effectively tackle these challenges while simultaneously ensuring data freshness and accuracy within distributed sensing environments. 
+The explosive growth of Internet of Things (IoT) has brought forth formidable challenges related to data security, privacy, and integrity. This thesis investigates decentralized solutions, with a particular focus on blockchain technology, to effectively tackle these challenges while simultaneously ensuring data freshness and accuracy within distributed sensing environments.
 The primary objectives of this research are to propose a blockchain system characterized by low process latency, develop smart contracts for creating sensor profiles, and implement data accuracy assessments to fortify data integrity.
 Recognizing the drawbacks of public blockchains, especially in terms of processing times and energy consumption, we have strategically embraced a private blockchain solution, Hyperledger Fabric to ensure suitability for real-time applications. This choice aligns with our vision for decentralized IoT system management, addressing issues like single points of failure, data immutability, trust, and overall security within IoT applications.
 A pivotal aspect of our proposed system is its utilization of sensor profiling, employing Z-Score-based outlier detection methods to enhance data integrity. The ability to detect outlier data holds paramount importance in safety-critical decision-making processes within distributed sensing environments.

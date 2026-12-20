@@ -31,8 +31,8 @@
       "endDate": "2021-01-01",
       "summary": "Development of GIS-based web and windows application.",
       "highlights": [
-        "Improved performance with redesigning database and queries", 
-        "Supervise team of 3-5 employees", 
+        "Improved performance with redesigning database and queries",
+        "Supervise team of 3-5 employees",
         "Highest customer satisfaction rate during my supervision"
       ]
     }
@@ -109,14 +109,7 @@
       "name": "Computer Engineering",
       "level": "PhD",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "AI",
-        "IoT",
-        "Blockchain",
-        "Distributed Systems",
-        "Trustworthy AI",
-        "Real-Time Systems"
-      ]
+      "keywords": ["AI", "IoT", "Blockchain", "Distributed Systems", "Trustworthy AI", "Real-Time Systems"]
     }
   ],
   "languages": [
@@ -135,14 +128,7 @@
     {
       "name": "Computer Engineering",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "AI",
-        "AI Verification",
-        "Cyber Security",
-        "Decentralized Systems",
-        "Real-Time Systems",
-        "Cryptography"
-      ]
+      "keywords": ["AI", "AI Verification", "Cyber Security", "Decentralized Systems", "Real-Time Systems", "Cryptography"]
     }
   ],
   "references": [
